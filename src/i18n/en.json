@@ -193,9 +193,10 @@
     "ageError": "Choose an age group.",
     "age": {
       "infant": "Under 1 year",
-      "child": "1 to 12 years",
-      "teen": "13 to 17 years",
-      "adult": "18 to 59 years",
+      "toddler": "1 to 4 years",
+      "child": "5 to 14 years",
+      "youngAdult": "15 to 29 years",
+      "adult": "30 to 59 years",
       "older": "60 years or older"
     },
     "feverStartLabel": "Date the fever started",

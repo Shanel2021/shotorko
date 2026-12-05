@@ -1,4 +1,4 @@
-export const AGE_GROUPS = ['infant', 'child', 'teen', 'adult', 'older'] as const
+export const AGE_GROUPS = ['infant', 'toddler', 'child', 'youngAdult', 'adult', 'older'] as const
 export type AgeGroup = (typeof AGE_GROUPS)[number]
 
 export const KNOWN_CONDITIONS = ['diabetes', 'highBloodPressure', 'heartDisease', 'kidneyDisease', 'pregnancy'] as const

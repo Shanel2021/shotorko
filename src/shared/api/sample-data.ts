@@ -111,7 +111,7 @@ function panelPatient(
 
 export function buildDoctorPanel(now: Date): PanelPatient[] {
   return [
-    panelPatient(now, 'panel-mitu', 'Mitu Rani Das', { ageGroup: 'adult', knownConditions: ['pregnancy'], illnessDay: 5, area: 'Mohammadpur', phoneSuffix: '202' }, (at) => [
+    panelPatient(now, 'panel-mitu', 'Mitu Rani Das', { ageGroup: 'youngAdult', knownConditions: ['pregnancy'], illnessDay: 5, area: 'Mohammadpur', phoneSuffix: '202' }, (at) => [
       recentReading(at, 26, { plateletPerMicrolitre: 120000, hematocritPercent: 38, temperatureC: fahrenheitToCelsius(100.9) }, 'mitu-1'),
       recentReading(at, 3, { plateletPerMicrolitre: 70000, hematocritPercent: 44, temperatureC: fahrenheitToCelsius(99.1) }, 'mitu-2'),
     ]),
@@ -119,11 +119,11 @@ export function buildDoctorPanel(now: Date): PanelPatient[] {
       recentReading(at, 20, { temperatureC: fahrenheitToCelsius(101.2) }, 'abdul-1'),
       recentReading(at, 2, { temperatureC: fahrenheitToCelsius(99.6), urineOutput: 'reduced', fluidIntakeGlasses: 4 }, 'abdul-2'),
     ]),
-    panelPatient(now, 'panel-nusrat', 'Nusrat Jahan', { ageGroup: 'adult', knownConditions: [], illnessDay: 6, area: 'Dhanmondi', phoneSuffix: '404' }, (at) => [
+    panelPatient(now, 'panel-nusrat', 'Nusrat Jahan', { ageGroup: 'youngAdult', knownConditions: [], illnessDay: 6, area: 'Dhanmondi', phoneSuffix: '404' }, (at) => [
       recentReading(at, 28, { plateletPerMicrolitre: 150000, hematocritPercent: 40 }, 'nusrat-1'),
       recentReading(at, 5, { plateletPerMicrolitre: 98000, hematocritPercent: 39 }, 'nusrat-2'),
     ]),
-    panelPatient(now, 'panel-tanvir', 'Tanvir Ahmed', { ageGroup: 'adult', knownConditions: [], illnessDay: 2, area: 'Badda', phoneSuffix: '505' }, (at) => [
+    panelPatient(now, 'panel-tanvir', 'Tanvir Ahmed', { ageGroup: 'youngAdult', knownConditions: [], illnessDay: 2, area: 'Badda', phoneSuffix: '505' }, (at) => [
       recentReading(at, 6, { temperatureC: fahrenheitToCelsius(102.4), symptoms: ['headache', 'bodyPain'] }, 'tanvir-1'),
     ]),
     panelPatient(now, 'panel-sumaiya', 'Sumaiya Akter', { ageGroup: 'child', knownConditions: [], illnessDay: 9, area: 'Uttara', phoneSuffix: '606' }, (at) => [

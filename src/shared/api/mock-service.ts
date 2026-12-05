@@ -17,7 +17,7 @@ interface MockStore {
   notes: DoctorNote[]
 }
 
-const STORE_KEY = 'shotorko.mock.v2'
+const STORE_KEY = 'shotorko.mock.v3'
 const LATENCY_MS = { min: 300, max: 800 }
 
 let memoryStore: MockStore | null = null
