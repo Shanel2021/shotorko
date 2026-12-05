@@ -101,10 +101,31 @@ Shotorko does not diagnose and does not replace a doctor.
 
 ## AI and third-party tools
 
-- Claude (Anthropic) helped write this code and the copy. The team reviewed each change before committing it.
-- Fonts: Anek Bangla and Anek Latin (SIL Open Font License), via Fontsource.
-- Libraries are listed in `package.json`.
-- All names and readings in the app are sample data.
+### AI tool
+
+- An AI coding assistant helped us write and debug the code, write the text in the app, and fix issues. The team set the requirements and reviewed and tested each change before committing it.
+- The app itself does not call any AI API yet. Bangla speech recognition and blood-report reading are planned for the build phase (11–20 December).
+
+### Third-party tools
+
+| Tool | What we use it for | License |
+|---|---|---|
+| React 19 | User interface | MIT |
+| TypeScript | Typed JavaScript | Apache 2.0 |
+| Vite | Development server and build | MIT |
+| Tailwind CSS 4 | Styling | MIT |
+| React Router 7 | Screens and navigation | MIT |
+| TanStack Query | Loading and saving data | MIT |
+| React Hook Form + Zod | Forms and input checks | MIT |
+| i18next + react-i18next | Bangla and English text | MIT |
+| date-fns | Dates in Bangla and English | MIT |
+| Fontsource: Anek Bangla, Anek Latin | Fonts | SIL Open Font License |
+| Vitest + Testing Library + jsdom | Automated tests | MIT |
+| ESLint + typescript-eslint | Code checks | MIT |
+| GitHub | Code hosting | Service |
+| Vercel | Hosting the live prototype | Service |
+
+The exact versions are listed in `package.json`. All names and readings in the app are sample data.
 
 ## Team
 

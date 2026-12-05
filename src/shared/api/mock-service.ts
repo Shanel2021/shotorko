@@ -34,7 +34,8 @@ function loadStore(): MockStore {
       memoryStore = { ...freshStore(), ...(JSON.parse(saved) as Partial<MockStore>) }
       return memoryStore
     } catch {
-      // A corrupted store is replaced with fresh sample data below.
+      memoryStore = freshStore()
+      return memoryStore
     }
   }
   memoryStore = freshStore()
