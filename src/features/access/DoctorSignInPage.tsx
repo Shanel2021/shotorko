@@ -106,21 +106,15 @@ export default function DoctorSignInPage() {
           </Button>
         </form>
 
-        <section className="flex flex-col gap-3 rounded-panel bg-brand-soft p-4">
-          <h2 className="font-semibold">{t('doctorSignIn.demoTitle')}</h2>
-          <p className="text-sm">
-            {t('doctorSignIn.demoBody', { email: DEMO_DOCTOR_CREDENTIALS.email, password: DEMO_DOCTOR_CREDENTIALS.password })}
-          </p>
-          <Button
-            variant="secondary"
-            onClick={() => {
-              setValue('email', DEMO_DOCTOR_CREDENTIALS.email)
-              setValue('password', DEMO_DOCTOR_CREDENTIALS.password)
-            }}
-          >
-            {t('doctorSignIn.useDemo')}
-          </Button>
-        </section>
+        <Button
+          variant="secondary"
+          onClick={() => {
+            setValue('email', DEMO_DOCTOR_CREDENTIALS.email)
+            setValue('password', DEMO_DOCTOR_CREDENTIALS.password)
+          }}
+        >
+          {t('doctorSignIn.useDemo')}
+        </Button>
 
         <Link to="/welcome" className="inline-flex min-h-11 items-center font-semibold text-brand underline">
           {t('doctorSignIn.back')}
