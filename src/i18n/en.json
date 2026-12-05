@@ -1,0 +1,294 @@
+{
+  "app": {
+    "name": "Shotorko",
+    "sampleData": "Sample data: this is a demo patient",
+    "skipToContent": "Skip to main content"
+  },
+  "language": {
+    "label": "Language",
+    "bn": "বাংলা",
+    "en": "English"
+  },
+  "nav": {
+    "label": "Main",
+    "today": "Today",
+    "history": "History",
+    "summary": "Doctor summary"
+  },
+  "common": {
+    "tryAgain": "Try again",
+    "loading": "Loading",
+    "notRecorded": "Not recorded",
+    "none": "None",
+    "back": "Back to today"
+  },
+  "status": {
+    "stable": "Stable",
+    "watch": "Watch closely",
+    "urgent": "Go to hospital now"
+  },
+  "illness": {
+    "day": "Day {{day}} of illness",
+    "phase": {
+      "fever": "fever phase",
+      "critical": "critical phase",
+      "recovery": "recovery phase"
+    },
+    "dayAndPhase": "Day {{day}} of illness, {{phase}}"
+  },
+  "explain": {
+    "urgent": "A warning sign was logged. Go to hospital now. Do not wait for the next check-in.",
+    "criticalWindow": "Days {{first}} to {{last}} are the most dangerous. When the fever comes down, it can look like recovery, but this is when to watch most closely.",
+    "nearCriticalWindow": "The most dangerous days, {{first}} to {{last}}, are close. Keep checking in on time.",
+    "noRecentCheckIn": "There is no check-in from the last 24 hours. Add one now.",
+    "incompleteCheckIn": "The last check-in is missing the temperature or urine answer. Add a full check-in.",
+    "fallingPlatelet": "The platelet count is falling. Keep checking in and watch for warning signs.",
+    "stable": "No warning signs. Keep giving plenty of fluids and check in again on time."
+  },
+  "today": {
+    "title": "Today",
+    "editPatient": "Edit patient details",
+    "nextCheckIn": "Next check-in: {{time}}",
+    "nextCheckInNow": "Next check-in: now",
+    "addCheckIn": "Add today’s check-in",
+    "seeWhatToDo": "See what to do now",
+    "saved": "Check-in saved.",
+    "noPatientTitle": "No patient set up yet",
+    "noPatientBody": "Add the patient’s details first. It takes about a minute.",
+    "noPatientAction": "Set up the patient",
+    "noCheckIns": "No check-ins yet. Add today’s reading.",
+    "loadError": "The patient’s readings did not load. Check your internet connection, then try again.",
+    "doctorNoteTitle": "Note from {{doctor}}"
+  },
+  "signs": {
+    "severeAbdominalPain": {
+      "label": "Severe stomach pain",
+      "hint": "Pain that does not stop, or hurts when the stomach is pressed"
+    },
+    "persistentVomiting": {
+      "label": "Vomiting again and again",
+      "hint": "Cannot keep water or food down"
+    },
+    "mucosalBleeding": {
+      "label": "Bleeding from gums or nose",
+      "hint": ""
+    },
+    "bloodInVomitOrStool": {
+      "label": "Blood in vomit or stool",
+      "hint": "Black stool counts too"
+    },
+    "lethargyOrRestlessness": {
+      "label": "Very weak, drowsy or restless",
+      "hint": "Hard to wake, or behaving unusually"
+    },
+    "rapidBreathing": {
+      "label": "Fast breathing or trouble breathing",
+      "hint": ""
+    },
+    "fluidAccumulation": {
+      "label": "Swelling of the belly, chest or legs",
+      "hint": "A sign of fluid building up in the body"
+    }
+  },
+  "reasons": {
+    "reducedUrineOutput": "Passing little or no urine",
+    "risingHematocritFallingPlatelet": "Hematocrit rising while the platelet count falls"
+  },
+  "checkIn": {
+    "title": "Today’s check-in",
+    "intro": "Answer what you can. It takes under a minute.",
+    "temperatureLabel": "Temperature",
+    "temperatureHint": "Leave empty if you have not measured it.",
+    "temperatureError": "Enter a temperature between {{min}} and {{max}}.",
+    "unitLabel": "Temperature unit",
+    "warningTitle": "Warning signs",
+    "warningHint": "Tick any you see now or saw since the last check-in.",
+    "symptomsTitle": "Other symptoms",
+    "symptoms": {
+      "headache": "Headache",
+      "bodyPain": "Body or joint pain",
+      "rash": "Rash",
+      "nausea": "Feeling sick"
+    },
+    "fluidsLabel": "Glasses of fluid in the last 24 hours",
+    "fluidsHint": "Water, saline, coconut water and soup all count. One glass is about 250 ml.",
+    "fluidsError": "Enter a number from 0 to 40.",
+    "urineLabel": "Urine in the last few hours",
+    "urine": {
+      "normal": "Normal",
+      "reduced": "Less than usual",
+      "none": "Hardly any or none"
+    },
+    "labsTitle": "Blood test results (optional)",
+    "labsHint": "Copy the numbers from the latest blood test report, if you have one.",
+    "plateletLabel": "Platelet count (per µL)",
+    "plateletError": "Enter the platelet count as a whole number, for example 150000.",
+    "hematocritLabel": "Hematocrit, HCT or PCV (%)",
+    "hematocritError": "Enter a hematocrit between 10 and 80.",
+    "save": "Save check-in",
+    "saving": "Saving check-in",
+    "saveError": "The check-in was not saved. Your connection may be down. Your answers are still here, so try again."
+  },
+  "escalation": {
+    "title": "Go to hospital now",
+    "body": "These are warning signs that dengue may be becoming severe. Go to the nearest hospital now.",
+    "call999": "Call 999",
+    "call999Hint": "National emergency",
+    "call16263": "Call 16263",
+    "call16263Hint": "DGHS health hotline",
+    "whyTitle": "Why",
+    "whyFallback": "A warning sign was logged in the last check-in.",
+    "bringTitle": "Take with you",
+    "bring": {
+      "reports": "Any blood test reports",
+      "medicines": "The medicines given so far, with the times of each paracetamol dose",
+      "phone": "This phone, to show the doctor summary"
+    },
+    "openSummary": "Open the doctor summary"
+  },
+  "history": {
+    "title": "History",
+    "timelineTitle": "Illness timeline",
+    "timelineLabel": "Fever readings by day of illness. Days {{first}} to {{last}} are marked as the most dangerous. Today is day {{today}}.",
+    "criticalWindow": "Most dangerous: days {{first}}–{{last}}",
+    "todayMarker": "Today",
+    "dayAxis": "Day of illness. Temperature in {{unit}}.",
+    "readingsTitle": "All check-ins",
+    "empty": "No check-ins yet. Add today’s reading.",
+    "loadError": "The history did not load. Check your internet connection, then try again.",
+    "warningSignsLogged": "Warning signs: {{signs}}",
+    "noWarningSigns": "No warning signs",
+    "labs": "Platelet {{platelet}}, HCT {{hematocrit}}%"
+  },
+  "summary": {
+    "title": "Doctor summary",
+    "intro": "Show this page to the doctor, or print it.",
+    "print": "Print or save as PDF",
+    "patient": "Patient",
+    "ageGroup": "Age group",
+    "conditions": "Known conditions",
+    "feverStart": "Fever started",
+    "illnessDay": "Day of illness",
+    "currentStatus": "Status now",
+    "reasons": "Reasons",
+    "readingsTitle": "Check-ins",
+    "columns": {
+      "time": "Time",
+      "temperature": "Temp.",
+      "warningSigns": "Warning signs",
+      "fluids": "Fluids (glasses)",
+      "urine": "Urine",
+      "platelet": "Platelet",
+      "hematocrit": "HCT %"
+    },
+    "prepared": "Prepared on {{date}}",
+    "empty": "No check-ins yet. Add today’s reading.",
+    "loadError": "The summary did not load. Check your internet connection, then try again."
+  },
+  "patient": {
+    "title": "Patient details",
+    "nameLabel": "Patient’s name",
+    "nameError": "Enter the patient’s name.",
+    "ageLabel": "Age group",
+    "ageError": "Choose an age group.",
+    "age": {
+      "infant": "Under 1 year",
+      "child": "1 to 12 years",
+      "teen": "13 to 17 years",
+      "adult": "18 to 59 years",
+      "older": "60 years or older"
+    },
+    "feverStartLabel": "Date the fever started",
+    "feverStartHint": "If unsure, choose the earliest day you think it began.",
+    "feverStartError": "Choose a date that is today or earlier.",
+    "conditionsLabel": "Known conditions",
+    "conditionsHint": "Tick any that apply.",
+    "conditions": {
+      "diabetes": "Diabetes",
+      "highBloodPressure": "High blood pressure",
+      "heartDisease": "Heart disease",
+      "kidneyDisease": "Kidney disease",
+      "pregnancy": "Pregnancy"
+    },
+    "save": "Save patient details",
+    "saving": "Saving patient details",
+    "saveError": "The patient details were not saved. Your connection may be down. Try again.",
+    "restoreSample": "Load the sample patient",
+    "loadError": "The patient details did not load. Check your internet connection, then try again.",
+    "switchUser": "Change who uses this app"
+  },
+  "disclaimer": "Shotorko does not diagnose and does not replace a doctor. If you are worried, go to a hospital.",
+  "welcome": {
+    "lead": "Watch a dengue patient at home and know when to go to hospital.",
+    "chooseTitle": "Who is using Shotorko?",
+    "family": "I am caring for a patient",
+    "familyHint": "Daily check-ins, one clear status, and when to go to hospital",
+    "doctor": "I am a doctor",
+    "doctorHint": "See your patients’ check-ins and alerts, and confirm referrals"
+  },
+  "doctorSignIn": {
+    "title": "Sign in for doctors",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "emailError": "Enter your email address.",
+    "passwordError": "Enter your password.",
+    "submit": "Sign in",
+    "submitting": "Signing in",
+    "invalid": "The email or password is not right. Check both and sign in again.",
+    "unavailable": "Could not sign in. Your connection may be down. Try again.",
+    "demoTitle": "Demo account",
+    "demoBody": "This prototype has one sample doctor account. Email: {{email}}. Password: {{password}}.",
+    "useDemo": "Fill in the demo account",
+    "back": "Back"
+  },
+  "doctor": {
+    "portal": "For doctors",
+    "signOut": "Sign out",
+    "sampleData": "Sample data: these are demo patients",
+    "patientsTitle": "Your patients",
+    "patientsIntro": "Patients who need you most are at the top.",
+    "filterLabel": "Show patients",
+    "all": "All",
+    "day": "Day {{day}}",
+    "lastCheckIn": "Last check-in {{time}}",
+    "noCheckIn": "No check-in yet",
+    "referralConfirmed": "Referral confirmed",
+    "noPatients": "No patients in this group.",
+    "loadError": "Your patient list did not load. Check your internet connection, then try again.",
+    "patientLoadError": "This patient’s details did not load. Check your internet connection, then try again.",
+    "notFound": "This patient is not on your list.",
+    "backToList": "Back to your patients",
+    "area": "Area",
+    "unknown": "Not given",
+    "whyTitle": "Why this status",
+    "watchReasons": {
+      "criticalWindow": "In the critical phase, days {{first}} to {{last}}",
+      "nearCriticalWindow": "One day from the critical phase",
+      "noRecentCheckIn": "No check-in in the last 24 hours",
+      "incompleteCheckIn": "Last check-in is missing temperature or urine",
+      "fallingPlatelet": "Platelet count falling"
+    },
+    "stableReason": "A complete check-in from the last 24 hours with no warning signs",
+    "confirmReferral": "Confirm hospital referral",
+    "confirming": "Confirming referral",
+    "referralConfirmedAt": "Referral confirmed at {{time}}.",
+    "callFamily": "Call the family",
+    "familyPhone": "Family phone: {{phone}}",
+    "noPhone": "No family phone number on record.",
+    "notesTitle": "Notes to the family",
+    "noteLabel": "Write a note. The family sees it on their Today screen.",
+    "noteError": "Write a note before sending it.",
+    "sendNote": "Send note",
+    "sending": "Sending note",
+    "noNotes": "No notes yet.",
+    "noteMeta": "{{doctor}}, {{time}}",
+    "actionError": "That was not saved. Your connection may be down. Try again."
+  },
+  "voice": {
+    "button": "Answer by speaking (prototype)",
+    "hint": "Prototype: this plays one sample Bangla answer. Real speech recognition is built in the 11–20 December build phase.",
+    "listening": "Listening to the sample answer",
+    "heard": "What was said",
+    "filled": "The temperature and warning signs from this answer are filled in below. Check them before saving."
+  }
+}
