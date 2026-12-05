@@ -2,7 +2,8 @@
   "app": {
     "name": "সতর্ক",
     "sampleData": "নমুনা তথ্য: এটি একজন ডেমো রোগী",
-    "skipToContent": "মূল অংশে যান"
+    "skipToContent": "মূল অংশে যান",
+    "signOut": "সাইন আউট"
   },
   "language": {
     "label": "ভাষা",

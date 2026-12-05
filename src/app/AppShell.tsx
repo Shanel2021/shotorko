@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Navigate, NavLink, Outlet, ScrollRestoration } from 'react-router'
 import { usePatient } from '../shared/api/queries'
-import { useRole } from '../shared/lib/role'
+import { setRole, useRole } from '../shared/lib/role'
 import { BrandMark } from '../shared/ui/BrandMark'
 import { LanguageSwitch } from '../shared/ui/LanguageSwitch'
 import { HistoryIcon, SummaryIcon, TodayIcon } from '../shared/ui/Icons'
@@ -52,7 +52,16 @@ export function AppShell() {
           <BrandMark />
           {t('app.name')}
         </span>
-        <LanguageSwitch />
+        <div className="flex items-center gap-2">
+          <LanguageSwitch />
+          <button
+            type="button"
+            onClick={() => setRole(null)}
+            className="min-h-11 rounded-control border border-border px-3 text-sm font-semibold hover:border-text"
+          >
+            {t('app.signOut')}
+          </button>
+        </div>
       </header>
       {isSample ? (
         <p className="mx-4 mb-2 rounded-control bg-brand-soft px-3 py-1.5 text-sm text-text print:hidden">{t('app.sampleData')}</p>

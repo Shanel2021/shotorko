@@ -2,7 +2,8 @@
   "app": {
     "name": "Shotorko",
     "sampleData": "Sample data: this is a demo patient",
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "signOut": "Sign out"
   },
   "language": {
     "label": "Language",
