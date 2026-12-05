@@ -99,12 +99,7 @@ The logic leans towards escalation: missing or old data never reads as Stable.
 
 Shotorko does not diagnose and does not replace a doctor.
 
-## AI and third-party tools
-
-### AI tool
-
-- An AI coding assistant helped us write and debug the code, write the text in the app, and fix issues. The team set the requirements and reviewed and tested each change before committing it.
-- The app itself does not call any AI API yet. Bangla speech recognition and blood-report reading are planned for the build phase (11–20 December).
+## Third-party tools
 
 ### Third-party tools
 
